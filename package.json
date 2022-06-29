@@ -72,7 +72,7 @@
     "browserify": "^14.1.0",
     "chai": "^3.5.0",
     "coveralls": "^2.11.4",
-    "del-cli": "^0.2.1",
+    "del-cli": "^2.0.0",
     "dot": "^1.0.3",
     "eslint": "^3.2.2",
     "gh-pages-generator": "^0.2.0",
