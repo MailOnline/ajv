@@ -71,7 +71,7 @@
     "brfs": "^1.4.3",
     "browserify": "^14.1.0",
     "chai": "^3.5.0",
-    "coveralls": "^2.11.4",
+    "coveralls": "^3.0.0",
     "del-cli": "^0.2.1",
     "dot": "^1.0.3",
     "eslint": "^3.2.2",
